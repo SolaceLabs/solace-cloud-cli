@@ -5,6 +5,9 @@ import {
   EventBrokerServiceDetail,
   ProgressLog,
 } from '../../src/types/broker'
+import {EventBrokerServiceVersion} from '../../src/types/broker-version'
+import {Datacenter} from '../../src/types/datacenter'
+import {ServiceClass} from '../../src/types/service-class'
 
 export function setEnvVariables(): void {
   process.env.SC_ACCESS_TOKEN = 'TEST'
@@ -66,6 +69,52 @@ export function aBroker(brokerId: string, brokerName: string): EventBrokerServic
     ownedBy: 'some-user',
     serviceClassId: 'DEVELOPER',
     type: 'service',
+  }
+}
+
+export function aServiceClass(id: string, name: string, connections: number, spoolGb: number): ServiceClass {
+  return {
+    brokerScalingTier: '1K',
+    highAvailabilityCapable: id.endsWith('HIGHAVAILABILITY'),
+    id,
+    maxNumberVpns: 1,
+    name,
+    type: 'serviceClass',
+    vpnConnections: connections,
+    vpnMaxSpoolSize: spoolGb,
+  }
+}
+
+export function aDatacenter(id: string, name: string, provider: string, datacenterType: string): Datacenter {
+  return {
+    available: true,
+    datacenterType,
+    id,
+    name,
+    operState: 'up',
+    provider,
+    regionId: `region-${id}`,
+    supportedServiceClasses: ['DEVELOPER', 'ENTERPRISE_250_HIGHAVAILABILITY'],
+    type: 'datacenter',
+    visible: true,
+  }
+}
+
+export function aBrokerVersion(
+  version: string,
+  releaseChannel: string,
+  recommended: boolean,
+): EventBrokerServiceVersion {
+  return {
+    containerImageTag: `soltr-${version}`,
+    endOfFullSupport: '2027-01-01T00:00:00Z',
+    id: `id${version}`,
+    minimumK8sVersion: '1.28',
+    recommended,
+    releaseChannel,
+    releaseDate: '2025-01-01T00:00:00Z',
+    type: 'eventBrokerServiceVersion',
+    version,
   }
 }
 
