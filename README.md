@@ -43,7 +43,7 @@ $ npm install -g @dishantlangayan/solace-cloud-cli
 $ sc COMMAND
 running command...
 $ sc (--version)
-@dishantlangayan/solace-cloud-cli/0.8.0 linux-x64 node-v24.22.3
+@dishantlangayan/solace-cloud-cli/0.9.0 darwin-arm64 node-v26.12.1
 $ sc --help [COMMAND]
 USAGE
   $ sc COMMAND
@@ -195,7 +195,7 @@ EXAMPLES
   $ sc account list
 ```
 
-_See code: [src/commands/account/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/account/list.ts)_
+_See code: [src/commands/account/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/account/list.ts)_
 
 ## `sc account login`
 
@@ -245,7 +245,7 @@ EXAMPLES
   $ sc account login --org=my-org-id --base-url=https://api.custom.solace.cloud
 ```
 
-_See code: [src/commands/account/login.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/account/login.ts)_
+_See code: [src/commands/account/login.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/account/login.ts)_
 
 ## `sc account logout`
 
@@ -283,7 +283,7 @@ EXAMPLES
   $ sc account logout --org=my-org-id --no-prompt
 ```
 
-_See code: [src/commands/account/logout.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/account/logout.ts)_
+_See code: [src/commands/account/logout.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/account/logout.ts)_
 
 ## `sc autocomplete [SHELL]`
 
@@ -314,7 +314,7 @@ EXAMPLES
   $ sc autocomplete --refresh-cache
 ```
 
-_See code: [@oclif/plugin-autocomplete](https://github.com/oclif/plugin-autocomplete/blob/v3.2.40/src/commands/autocomplete/index.ts)_
+_See code: [@oclif/plugin-autocomplete](https://github.com/oclif/plugin-autocomplete/blob/v3.3.0/src/commands/autocomplete/index.ts)_
 
 ## `sc broker acl-profile client-connect-exceptions create`
 
@@ -348,7 +348,7 @@ EXAMPLES
   $ sc broker acl-profile client-connect-exceptions create --name=myProfile --address=192.168.1.0/24
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/client-connect-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/client-connect-exceptions/create.ts)_
 
 ## `sc broker acl-profile client-connect-exceptions delete`
 
@@ -385,7 +385,7 @@ EXAMPLES
   $ sc broker acl-profile client-connect-exceptions delete --name=myProfile --address=10.0.0.0/8 --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/client-connect-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/client-connect-exceptions/delete.ts)_
 
 ## `sc broker acl-profile client-connect-exceptions list`
 
@@ -417,7 +417,7 @@ EXAMPLES
   $ sc broker acl-profile client-connect-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/client-connect-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/client-connect-exceptions/list.ts)_
 
 ## `sc broker acl-profile create`
 
@@ -471,7 +471,7 @@ EXAMPLES
   $ sc broker acl-profile create --name=myProfile --client-connect-default-action=allow --publish-topic-default-action=disallow --subscribe-topic-default-action=allow
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/create.ts)_
 
 ## `sc broker acl-profile delete`
 
@@ -508,7 +508,7 @@ EXAMPLES
   $ sc broker acl-profile delete --name=myProfile --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/delete.ts)_
 
 ## `sc broker acl-profile display`
 
@@ -540,7 +540,7 @@ EXAMPLES
   $ sc broker acl-profile display --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/display.ts)_
 
 ## `sc broker acl-profile list`
 
@@ -583,7 +583,7 @@ EXAMPLES
   $ sc broker acl-profile list --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/list.ts)_
 
 ## `sc broker acl-profile publish-topic-exceptions create`
 
@@ -620,7 +620,7 @@ EXAMPLES
   $ sc broker acl-profile publish-topic-exceptions create --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/publish-topic-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/publish-topic-exceptions/create.ts)_
 
 ## `sc broker acl-profile publish-topic-exceptions delete`
 
@@ -659,7 +659,7 @@ EXAMPLES
   $ sc broker acl-profile publish-topic-exceptions delete --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/publish-topic-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/publish-topic-exceptions/delete.ts)_
 
 ## `sc broker acl-profile publish-topic-exceptions list`
 
@@ -691,7 +691,7 @@ EXAMPLES
   $ sc broker acl-profile publish-topic-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/publish-topic-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/publish-topic-exceptions/list.ts)_
 
 ## `sc broker acl-profile subscribe-share-name-exceptions create`
 
@@ -728,7 +728,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-share-name-exceptions create --name=myProfile --topic="devices/+" --syntax=mqtt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/subscribe-share-name-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/create.ts)_
 
 ## `sc broker acl-profile subscribe-share-name-exceptions delete`
 
@@ -767,7 +767,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-share-name-exceptions delete --name=myProfile --topic="devices/+" --syntax=mqtt --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/subscribe-share-name-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/delete.ts)_
 
 ## `sc broker acl-profile subscribe-share-name-exceptions list`
 
@@ -799,7 +799,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-share-name-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/subscribe-share-name-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/list.ts)_
 
 ## `sc broker acl-profile subscribe-topic-exceptions create`
 
@@ -837,7 +837,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-topic-exceptions create --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/subscribe-topic-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/create.ts)_
 
 ## `sc broker acl-profile subscribe-topic-exceptions delete`
 
@@ -877,7 +877,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-topic-exceptions delete --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/subscribe-topic-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/delete.ts)_
 
 ## `sc broker acl-profile subscribe-topic-exceptions list`
 
@@ -909,7 +909,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-topic-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/subscribe-topic-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/list.ts)_
 
 ## `sc broker acl-profile update`
 
@@ -957,7 +957,7 @@ EXAMPLES
   $ sc broker acl-profile update --acl-profile-name=myProfile --publish-topic-default-action=disallow
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/acl-profile/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/acl-profile/update.ts)_
 
 ## `sc broker client-profile create`
 
@@ -1026,7 +1026,7 @@ EXAMPLES
   $ sc broker client-profile create --name=myProfile --no-allow-guaranteed-msg-send-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-profile/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-profile/create.ts)_
 
 ## `sc broker client-profile delete`
 
@@ -1061,7 +1061,7 @@ EXAMPLES
   $ sc broker client-profile delete --name=myProfile --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-profile/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-profile/delete.ts)_
 
 ## `sc broker client-profile display`
 
@@ -1092,7 +1092,7 @@ EXAMPLES
   $ sc broker client-profile display --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-profile/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-profile/display.ts)_
 
 ## `sc broker client-profile list`
 
@@ -1137,7 +1137,7 @@ EXAMPLES
   $ sc broker client-profile list --name="*prod*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-profile/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-profile/list.ts)_
 
 ## `sc broker client-profile update`
 
@@ -1206,7 +1206,7 @@ EXAMPLES
   $ sc broker client-profile update --name=myProfile --eliding-delay=100
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-profile/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-profile/update.ts)_
 
 ## `sc broker client-username create`
 
@@ -1256,7 +1256,7 @@ EXAMPLES
   $ sc broker client-username create --username=admin --enabled --subscription-manager-enabled --guaranteed-endpoint-permission-override-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-username/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-username/create.ts)_
 
 ## `sc broker client-username delete`
 
@@ -1295,7 +1295,7 @@ EXAMPLES
   $ sc broker client-username delete --username=user1 --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-username/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-username/delete.ts)_
 
 ## `sc broker client-username display`
 
@@ -1327,7 +1327,7 @@ EXAMPLES
   $ sc broker client-username display --username=user1
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-username/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-username/display.ts)_
 
 ## `sc broker client-username list`
 
@@ -1372,7 +1372,7 @@ EXAMPLES
   $ sc broker client-username list --username="admin*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-username/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-username/list.ts)_
 
 ## `sc broker client-username update`
 
@@ -1385,17 +1385,19 @@ USAGE
     [--guaranteed-endpoint-permission-override-enabled] [--password <value>] [--subscription-manager-enabled]
 
 FLAGS
-  -b, --broker-name=<value>                              Stored broker name. If not provided, uses the default broker.
-  -u, --username=<value>                                 (required) The name of the Client Username to update.
-  -v, --msg-vpn-name=<value>                             The name of the Message VPN.
-      --acl-profile-name=<value>                         The ACL Profile name for authorization.
-      --broker-id=<value>                                Stored broker identifier. If not provided, uses the default
-                                                         broker.
-      --client-profile-name=<value>                      The Client Profile name for connection settings.
-      --enabled                                          Enable or disable the Client Username.
-      --guaranteed-endpoint-permission-override-enabled  Enable or disable permission override for guaranteed endpoints.
-      --password=<value>                                 Update the password for authentication.
-      --subscription-manager-enabled                     Enable or disable subscription management capability.
+  -b, --broker-name=<value>                                   Stored broker name. If not provided, uses the default
+                                                              broker.
+  -u, --username=<value>                                      (required) The name of the Client Username to update.
+  -v, --msg-vpn-name=<value>                                  The name of the Message VPN.
+      --acl-profile-name=<value>                              The ACL Profile name for authorization.
+      --broker-id=<value>                                     Stored broker identifier. If not provided, uses the
+                                                              default broker.
+      --client-profile-name=<value>                           The Client Profile name for connection settings.
+      --[no-]enabled                                          Enable or disable the Client Username.
+      --[no-]guaranteed-endpoint-permission-override-enabled  Enable or disable permission override for guaranteed
+                                                              endpoints.
+      --password=<value>                                      Update the password for authentication.
+      --[no-]subscription-manager-enabled                     Enable or disable subscription management capability.
 
 GLOBAL FLAGS
   --json                Format output as json.
@@ -1414,6 +1416,8 @@ DESCRIPTION
 EXAMPLES
   $ sc broker client-username update --username=user1 --enabled
 
+  $ sc broker client-username update --username=user1 --no-enabled
+
   $ sc broker client-username update --username=user1 --acl-profile-name=new-acl
 
   $ sc broker client-username update --username=user1 --password=newPassword123
@@ -1421,7 +1425,7 @@ EXAMPLES
   $ sc broker client-username update --username=admin --subscription-manager-enabled --guaranteed-endpoint-permission-override-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/client-username/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/client-username/update.ts)_
 
 ## `sc broker login basic`
 
@@ -1464,7 +1468,7 @@ EXAMPLES
   $ sc broker login basic --broker-name=default-broker --semp-url=https://broker.example.com --semp-port=943 --set-default
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/login/basic.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/login/basic.ts)_
 
 ## `sc broker login cloud`
 
@@ -1508,7 +1512,7 @@ EXAMPLES
   $ sc broker login cloud --broker-name=prod --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/login/cloud.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/login/cloud.ts)_
 
 ## `sc broker login list`
 
@@ -1533,7 +1537,7 @@ EXAMPLES
   $ sc broker login list
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/login/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/login/list.ts)_
 
 ## `sc broker logout`
 
@@ -1569,7 +1573,7 @@ EXAMPLES
   $ sc broker logout --broker-name=prod --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/logout.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/logout.ts)_
 
 ## `sc broker msg-vpn create`
 
@@ -1625,7 +1629,7 @@ EXAMPLES
   $ sc broker msg-vpn create --name=myVpn --authentication-basic-type=internal --authentication-basic-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/msg-vpn/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/msg-vpn/create.ts)_
 
 ## `sc broker msg-vpn delete`
 
@@ -1660,7 +1664,7 @@ EXAMPLES
   $ sc broker msg-vpn delete --name=myVpn --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/msg-vpn/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/msg-vpn/delete.ts)_
 
 ## `sc broker msg-vpn display`
 
@@ -1691,7 +1695,7 @@ EXAMPLES
   $ sc broker msg-vpn display --name=myVpn
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/msg-vpn/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/msg-vpn/display.ts)_
 
 ## `sc broker msg-vpn list`
 
@@ -1734,7 +1738,7 @@ EXAMPLES
   $ sc broker msg-vpn list --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/msg-vpn/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/msg-vpn/list.ts)_
 
 ## `sc broker msg-vpn update`
 
@@ -1792,7 +1796,7 @@ EXAMPLES
   $ sc broker msg-vpn update --name=myVpn --no-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/msg-vpn/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/msg-vpn/update.ts)_
 
 ## `sc broker queue-template create`
 
@@ -1854,7 +1858,7 @@ EXAMPLES
   $ sc broker queue-template create --name=myTemplate --queue-name-filter="order.*"
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue-template/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue-template/create.ts)_
 
 ## `sc broker queue-template delete`
 
@@ -1893,7 +1897,7 @@ EXAMPLES
   $ sc broker queue-template delete --name=myTemplate --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue-template/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue-template/delete.ts)_
 
 ## `sc broker queue-template display`
 
@@ -1925,7 +1929,7 @@ EXAMPLES
   $ sc broker queue-template display --name=myTemplate
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue-template/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue-template/display.ts)_
 
 ## `sc broker queue-template list`
 
@@ -1970,7 +1974,7 @@ EXAMPLES
   $ sc broker queue-template list --name="*test*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue-template/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue-template/list.ts)_
 
 ## `sc broker queue-template update`
 
@@ -2032,7 +2036,7 @@ EXAMPLES
   $ sc broker queue-template update --name=myTemplate --queue-name-filter="order.*"
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue-template/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue-template/update.ts)_
 
 ## `sc broker queue create`
 
@@ -2080,7 +2084,7 @@ EXAMPLES
   $ sc broker queue create --name=myQueue --access-type=non-exclusive --max-msg-spool-usage=1024 --egress-enabled --ingress-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/create.ts)_
 
 ## `sc broker queue delete`
 
@@ -2116,7 +2120,7 @@ EXAMPLES
   $ sc broker queue delete --queue-name=myQueue --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/delete.ts)_
 
 ## `sc broker queue display`
 
@@ -2151,7 +2155,7 @@ EXAMPLES
   $ sc broker queue display --queue-name=myQueue --show-subscriptions
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/display.ts)_
 
 ## `sc broker queue list`
 
@@ -2197,7 +2201,7 @@ EXAMPLES
   $ sc broker queue list --name="*test*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/list.ts)_
 
 ## `sc broker queue subscriptions create`
 
@@ -2237,7 +2241,7 @@ EXAMPLES
   $ sc broker queue subscriptions create --name=myQueue --topic=events/user/*
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/subscriptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/subscriptions/create.ts)_
 
 ## `sc broker queue subscriptions delete`
 
@@ -2274,7 +2278,7 @@ EXAMPLES
   $ sc broker queue subscriptions delete --name=myQueue --topic=orders/> --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/subscriptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/subscriptions/delete.ts)_
 
 ## `sc broker queue update`
 
@@ -2325,7 +2329,7 @@ EXAMPLES
   $ sc broker queue update --name=myQueue --no-egress-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.11.2/src/commands/broker/queue/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.12.0/src/commands/broker/queue/update.ts)_
 
 ## `sc commands`
 
@@ -2354,7 +2358,7 @@ DESCRIPTION
   List all sc commands.
 ```
 
-_See code: [@oclif/plugin-commands](https://github.com/oclif/plugin-commands/blob/v4.1.40/src/commands/commands.ts)_
+_See code: [@oclif/plugin-commands](https://github.com/oclif/plugin-commands/blob/4.2.0/src/commands/commands.ts)_
 
 ## `sc help [COMMAND]`
 
@@ -2374,7 +2378,7 @@ DESCRIPTION
   Display help for sc.
 ```
 
-_See code: [@oclif/plugin-help](https://github.com/oclif/plugin-help/blob/v6.2.29/src/commands/help.ts)_
+_See code: [@oclif/plugin-help](https://github.com/oclif/plugin-help/blob/6.3.0/src/commands/help.ts)_
 
 ## `sc missionctrl broker-version list`
 
@@ -2435,7 +2439,7 @@ EXAMPLES
   $ sc missionctrl broker-version list --alias=my-alias --family-version=10.25 --all
 ```
 
-_See code: [src/commands/missionctrl/broker-version/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker-version/list.ts)_
+_See code: [src/commands/missionctrl/broker-version/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker-version/list.ts)_
 
 ## `sc missionctrl broker create`
 
@@ -2504,7 +2508,7 @@ EXAMPLES
   $ sc missionctrl broker create --alias=my-alias --name=MyBrokerName --datacenter-id=eks-ca-central-1a --service-class-id=DEVELOPER
 ```
 
-_See code: [src/commands/missionctrl/broker/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/create.ts)_
+_See code: [src/commands/missionctrl/broker/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/create.ts)_
 
 ## `sc missionctrl broker delete`
 
@@ -2547,7 +2551,7 @@ EXAMPLES
   $ sc missionctrl broker delete --broker-id=MyBrokerId --no-prompt
 ```
 
-_See code: [src/commands/missionctrl/broker/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/delete.ts)_
+_See code: [src/commands/missionctrl/broker/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/delete.ts)_
 
 ## `sc missionctrl broker display`
 
@@ -2586,7 +2590,7 @@ EXAMPLES
   $ sc missionctrl broker display --alias=my-alias --name=MyBrokerName
 ```
 
-_See code: [src/commands/missionctrl/broker/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/display.ts)_
+_See code: [src/commands/missionctrl/broker/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/display.ts)_
 
 ## `sc missionctrl broker list`
 
@@ -2647,7 +2651,7 @@ EXAMPLES
   $ sc missionctrl broker list --all
 ```
 
-_See code: [src/commands/missionctrl/broker/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/list.ts)_
+_See code: [src/commands/missionctrl/broker/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/list.ts)_
 
 ## `sc missionctrl broker opstatus`
 
@@ -2691,7 +2695,7 @@ EXAMPLES
   $ sc missionctrl broker opstatus --alias=my-alias -b <broker-id>
 ```
 
-_See code: [src/commands/missionctrl/broker/opstatus.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/opstatus.ts)_
+_See code: [src/commands/missionctrl/broker/opstatus.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/opstatus.ts)_
 
 ## `sc missionctrl broker state`
 
@@ -2733,7 +2737,7 @@ EXAMPLES
   $ sc missionctrl broker state --alias=my-alias --name=MyBrokerName
 ```
 
-_See code: [src/commands/missionctrl/broker/state.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/state.ts)_
+_See code: [src/commands/missionctrl/broker/state.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/state.ts)_
 
 ## `sc missionctrl broker update`
 
@@ -2778,7 +2782,7 @@ EXAMPLES
   $ sc missionctrl broker update --alias=my-alias --name <name> --new-name <new-name>
 ```
 
-_See code: [src/commands/missionctrl/broker/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/broker/update.ts)_
+_See code: [src/commands/missionctrl/broker/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/broker/update.ts)_
 
 ## `sc missionctrl datacenter list`
 
@@ -2838,7 +2842,7 @@ EXAMPLES
   $ sc missionctrl datacenter list --all
 ```
 
-_See code: [src/commands/missionctrl/datacenter/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/datacenter/list.ts)_
+_See code: [src/commands/missionctrl/datacenter/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/datacenter/list.ts)_
 
 ## `sc missionctrl service-class list`
 
@@ -2877,7 +2881,7 @@ EXAMPLES
   $ sc missionctrl service-class list --alias=my-alias --broker-family-version=10.25
 ```
 
-_See code: [src/commands/missionctrl/service-class/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/missionctrl/service-class/list.ts)_
+_See code: [src/commands/missionctrl/service-class/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/missionctrl/service-class/list.ts)_
 
 ## `sc platform env create`
 
@@ -2918,7 +2922,7 @@ EXAMPLES
   $ sc platform env create --alias=my-alias --name=MyEnvironment --isDefault
 ```
 
-_See code: [src/commands/platform/env/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/platform/env/create.ts)_
+_See code: [src/commands/platform/env/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/platform/env/create.ts)_
 
 ## `sc platform env delete`
 
@@ -2958,7 +2962,7 @@ EXAMPLES
   $ sc platform env delete --env-id=MyEnvId --no-prompt
 ```
 
-_See code: [src/commands/platform/env/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/platform/env/delete.ts)_
+_See code: [src/commands/platform/env/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/platform/env/delete.ts)_
 
 ## `sc platform env display`
 
@@ -2997,7 +3001,7 @@ EXAMPLES
   $ sc platform env display --alias=my-alias --name=MyEnvName
 ```
 
-_See code: [src/commands/platform/env/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/platform/env/display.ts)_
+_See code: [src/commands/platform/env/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/platform/env/display.ts)_
 
 ## `sc platform env list`
 
@@ -3039,7 +3043,7 @@ EXAMPLES
   $ sc platform env list --all
 ```
 
-_See code: [src/commands/platform/env/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/platform/env/list.ts)_
+_See code: [src/commands/platform/env/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/platform/env/list.ts)_
 
 ## `sc platform env update`
 
@@ -3083,7 +3087,7 @@ EXAMPLES
   $ sc platform env update --alias=my-alias --name=MyEnvName --new-name=MyNewEnvName
 ```
 
-_See code: [src/commands/platform/env/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/platform/env/update.ts)_
+_See code: [src/commands/platform/env/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/platform/env/update.ts)_
 
 ## `sc platform users list`
 
@@ -3138,7 +3142,7 @@ EXAMPLES
   $ sc platform users list --all
 ```
 
-_See code: [src/commands/platform/users/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.8.0/src/commands/platform/users/list.ts)_
+_See code: [src/commands/platform/users/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.9.0/src/commands/platform/users/list.ts)_
 
 ## `sc plugins`
 
@@ -3161,7 +3165,7 @@ EXAMPLES
   $ sc plugins
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/index.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/index.ts)_
 
 ## `sc plugins add PLUGIN`
 
@@ -3235,7 +3239,7 @@ EXAMPLES
   $ sc plugins inspect myplugin
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/inspect.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/inspect.ts)_
 
 ## `sc plugins install PLUGIN`
 
@@ -3284,7 +3288,7 @@ EXAMPLES
     $ sc plugins install someuser/someplugin
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/install.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/install.ts)_
 
 ## `sc plugins link PATH`
 
@@ -3315,7 +3319,7 @@ EXAMPLES
   $ sc plugins link myplugin
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/link.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/link.ts)_
 
 ## `sc plugins remove [PLUGIN]`
 
@@ -3356,7 +3360,7 @@ FLAGS
   --reinstall  Reinstall all plugins after uninstalling.
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/reset.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/reset.ts)_
 
 ## `sc plugins uninstall [PLUGIN]`
 
@@ -3384,7 +3388,7 @@ EXAMPLES
   $ sc plugins uninstall myplugin
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/uninstall.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/uninstall.ts)_
 
 ## `sc plugins unlink [PLUGIN]`
 
@@ -3428,7 +3432,7 @@ DESCRIPTION
   Update installed plugins.
 ```
 
-_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.13/src/commands/plugins/update.ts)_
+_See code: [@oclif/plugin-plugins](https://github.com/oclif/plugin-plugins/blob/7.0.18/src/commands/plugins/update.ts)_
 
 ## `sc search`
 
@@ -3444,7 +3448,7 @@ DESCRIPTION
   Once you select a command, hit enter and it will show the help for that command.
 ```
 
-_See code: [@oclif/plugin-search](https://github.com/oclif/plugin-search/blob/v1.2.38/src/commands/search.ts)_
+_See code: [@oclif/plugin-search](https://github.com/oclif/plugin-search/blob/v1.3.0/src/commands/search.ts)_
 
 ## `sc update [CHANNEL]`
 
@@ -3502,7 +3506,7 @@ FLAG DESCRIPTIONS
     Additionally shows the architecture, node version, operating system, and versions of plugins that the CLI is using.
 ```
 
-_See code: [@oclif/plugin-version](https://github.com/oclif/plugin-version/blob/v2.2.36/src/commands/version.ts)_
+_See code: [@oclif/plugin-version](https://github.com/oclif/plugin-version/blob/2.4.0/src/commands/version.ts)_
 
 ## `sc which`
 
@@ -3536,5 +3540,5 @@ EXAMPLES
     $ sc which "foo bar baz"
 ```
 
-_See code: [@oclif/plugin-which](https://github.com/oclif/plugin-which/blob/v3.2.43/src/commands/which.ts)_
+_See code: [@oclif/plugin-which](https://github.com/oclif/plugin-which/blob/3.3.0/src/commands/which.ts)_
 <!-- commandsstop -->
