@@ -43,7 +43,7 @@ $ npm install -g @dishantlangayan/solace-cloud-cli
 $ sc COMMAND
 running command...
 $ sc (--version)
-@dishantlangayan/solace-cloud-cli/0.10.0 darwin-arm64 node-v26.12.1
+@dishantlangayan/solace-cloud-cli/0.10.0 linux-x64 node-v24.22.3
 $ sc --help [COMMAND]
 USAGE
   $ sc COMMAND
