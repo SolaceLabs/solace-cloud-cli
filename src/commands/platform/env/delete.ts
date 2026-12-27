@@ -1,4 +1,4 @@
-import {ScCommand} from '@dishantlangayan/sc-cli-core'
+import {describeError, logger, ScCommand} from '@dishantlangayan/sc-cli-core'
 import {confirm} from '@inquirer/prompts'
 import {Flags} from '@oclif/core'
 
@@ -63,6 +63,7 @@ export default class PlatformEnvDelete extends ScCommand<typeof PlatformEnvDelet
       // API call to get environment by name
       const getEnvApiUrl = `${apiUrl}?name=${name}`
       const resp = await conn.get<EnvironmentListApiResponse>(getEnvApiUrl)
+      logger.debug('Looked up environment by name', {ids: resp.data.map(({id}) => id), name})
       if (resp.data.length > 1) {
         foundMultiple = true
       } else {
@@ -88,8 +89,9 @@ export default class PlatformEnvDelete extends ScCommand<typeof PlatformEnvDelet
             this.log('Deletion cancelled.')
             this.exit(0)
           }
-        } catch {
+        } catch (error) {
           // User cancelled the confirmation (Ctrl+C)
+          logger.debug('Prompt did not complete', describeError(error))
           this.log('Deletion cancelled.')
           this.exit(0)
         }

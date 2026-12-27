@@ -1,4 +1,4 @@
-import {OrgConfig, OrgError, OrgErrorCode, OrgManager, ScCommand} from '@dishantlangayan/sc-cli-core'
+import {describeError, logger, OrgConfig, OrgError, OrgErrorCode, OrgManager, ScCommand} from '@dishantlangayan/sc-cli-core'
 import {Flags} from '@oclif/core'
 import * as process from 'node:process'
 import * as readline from 'node:readline'
@@ -60,6 +60,11 @@ Required token permissions: Varies by operations you intend to perform`
 
       // Handle existing organization/alias
       const isUpdate = await this.handleExistingEntry(orgManager, identifier, flags.alias)
+      logger.debug('Saving organization', {
+        credentialSource: flags['no-prompt'] ? 'SC_ACCESS_TOKEN' : 'prompt',
+        identifier,
+        isUpdate,
+      })
 
       // Obtain access token
       const accessToken = await this.obtainAccessToken(flags['no-prompt'])
@@ -144,6 +149,8 @@ Required token permissions: Varies by operations you intend to perform`
    * Handles errors during login process
    */
   private handleLoginError(error: unknown): never {
+    logger.debug('Login failed', describeError(error))
+
     if (error instanceof OrgError) {
       switch (error.code) {
         case OrgErrorCode.FILE_WRITE_ERROR: {

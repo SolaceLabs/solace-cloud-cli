@@ -14,6 +14,14 @@ import {
   createTestAllOperationsResponse,
 } from '../../../util/test-utils.js'
 
+const anOperation = (completedSteps: number, status: string) => ({
+  createdTime: '2025-08-02T16:26:40Z',
+  id: 'MyOperationId',
+  operationType: 'createService',
+  progressLogs: createProgressLogsWithStatus(completedSteps, 3),
+  status,
+})
+
 describe('missionctrl:broker:opstatus', () => {
   const brokerName: string = 'MyTestBrokerName'
   const brokerId: string = 'MyTestBrokerId'
@@ -220,6 +228,25 @@ describe('missionctrl:broker:opstatus', () => {
       // Restore fake timers
       clock.restore()
     }
+  })
+
+  it('waits between polls when --show-progress is set', async () => {
+    // Arrange
+    const callTimes: number[] = []
+    scConnStub.callsFake(async () => {
+      callTimes.push(Date.now())
+      if (callTimes.length === 1) return {data: [anOperation(1, 'INPROGRESS')]}
+      return {data: callTimes.length < 4 ? anOperation(1, 'INPROGRESS') : anOperation(3, 'SUCCEEDED')}
+    })
+
+    // Act
+    await runCommand(`missionctrl:broker:opstatus -b ${brokerId} --show-progress --wait-ms 100`)
+
+    // Assert
+    expect(callTimes).to.have.length(4)
+    // Timers may fire a few milliseconds early
+    expect(callTimes[2] - callTimes[1]).to.be.at.least(90)
+    expect(callTimes[3] - callTimes[2]).to.be.at.least(90)
   })
 
   it(`runs missionctrl:broker:opstatus --alias=test-alias -b ${brokerId}`, async () => {

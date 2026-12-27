@@ -1,4 +1,4 @@
-import {ColumnConfig, createStreamTable, renderTable, ScConnection} from '@dishantlangayan/sc-cli-core'
+import {ColumnConfig, createStreamTable, logger, renderTable, ScConnection} from '@dishantlangayan/sc-cli-core'
 import {Flags} from '@oclif/core'
 
 /**
@@ -70,9 +70,10 @@ export async function* fetchPages<T, R extends PaginatedApiResponse<T>>(
   while (true) {
     // eslint-disable-next-line no-await-in-loop
     const resp = await conn.get<R>(buildUrl(pageNumber, options.pageSize))
+    const totalPages = resp.meta?.pagination?.totalPages ?? pageNumber
+    logger.debug('Fetched page', {items: resp.data.length, pageNumber, totalPages})
     yield resp
 
-    const totalPages = resp.meta?.pagination?.totalPages ?? pageNumber
     if (!options.all || pageNumber >= totalPages || resp.data.length === 0) {
       return
     }

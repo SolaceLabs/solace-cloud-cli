@@ -1,4 +1,4 @@
-import {renderTable, ScCommand, ScConnection, sleep} from '@dishantlangayan/sc-cli-core'
+import {logger, renderTable, ScCommand, ScConnection, sleep} from '@dishantlangayan/sc-cli-core'
 import {Flags} from '@oclif/core'
 import {MultiBar, Presets, SingleBar} from 'cli-progress'
 
@@ -75,6 +75,7 @@ export default class MissionctrlBrokerOpstatus extends ScCommand<typeof Missionc
       // API call to get broker by name
       apiUrl += `?customAttributes=name=="${name}"`
       const resp = await conn.get<EventBrokerListApiResponse>(apiUrl)
+      logger.debug('Looked up broker by name', {ids: resp.data.map(({id}) => id), name})
       // FUTURE: show status of multiple brokers operations that match the name
       if (resp.data.length === 0) {
         this.error(`No brokers found with name: ${name}.`)
@@ -125,9 +126,11 @@ export default class MissionctrlBrokerOpstatus extends ScCommand<typeof Missionc
         const opStatusApiUrl = `/missionControl/eventBrokerServices/${brokerId}/operations/${operationData.id}?expand=progressLogs`
         // eslint-disable-next-line no-await-in-loop
         const opStatusResp = await conn.get<EventBrokerOperationApiResponse>(opStatusApiUrl)
-        this.debug(
-          `Operation ID: ${operationData.id}, Type: ${operationData.operationType}, Status: ${operationData.status}`,
-        )
+        logger.debug('Fetched operation', {
+          id: operationData.id,
+          status: opStatusResp.data.status,
+          type: operationData.operationType,
+        })
         if (opStatusResp.data.progressLogs) {
           const numSteps = opStatusResp.data.progressLogs.length
           // start a new progress bar for the operation with a total value of size of the steps
@@ -157,7 +160,8 @@ export default class MissionctrlBrokerOpstatus extends ScCommand<typeof Missionc
       // Loop until all operations are completed
       while (!allCompleted) {
         // Wait before making the next API call
-        sleep(waitMs)
+        // eslint-disable-next-line no-await-in-loop
+        await sleep(waitMs)
         // Poll the status of all operations and update the progress bars
         // eslint-disable-next-line no-await-in-loop
         allCompleted = await this.pollAllOperationStatus(conn, brokerId, progressBars)
@@ -205,6 +209,8 @@ export default class MissionctrlBrokerOpstatus extends ScCommand<typeof Missionc
     if (completedOperations === progressBars.length) {
       allCompleted = true
     }
+
+    logger.debug('Polled operations', {completed: completedOperations, total: progressBars.length})
 
     return allCompleted
   }

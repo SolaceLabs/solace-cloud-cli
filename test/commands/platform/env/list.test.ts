@@ -66,6 +66,21 @@ describe('platform:env:list', () => {
     restoreStdoutIsTTY(stdoutIsTTY)
   })
 
+  it('logs the organization and pages to stderr only with --log-level=debug', async () => {
+    // Arrange
+    scConnStub.resolves({data: [anEnv('Default', true, false)], meta: aPagination(1, 10, 1, 1)})
+
+    // Act
+    const quiet = await runCommand('platform:env:list --json')
+    const debug = await runCommand('platform:env:list --json --log-level=debug')
+
+    // Assert
+    expect(quiet.stderr).to.not.contain('DEBUG')
+    expect(debug.stdout).to.equal(quiet.stdout)
+    expect(debug.stderr).to.contain('Using the default organization {"org":"default-org"}')
+    expect(debug.stderr).to.contain('Fetched page {"items":1,"pageNumber":1,"totalPages":1}')
+  })
+
   it('runs platform:env:list', async () => {
     // Arrange
     const envs = {

@@ -2,7 +2,7 @@
 // Reference implementation: src/commands/platform/env/delete.ts
 // Replaces the body of the file created by:
 //   ./node_modules/.bin/oclif generate command platform:thing:delete
-import {ScCommand} from '@dishantlangayan/sc-cli-core'
+import {describeError, logger, ScCommand} from '@dishantlangayan/sc-cli-core'
 import {confirm} from '@inquirer/prompts'
 import {Flags} from '@oclif/core'
 
@@ -64,6 +64,7 @@ export default class PlatformThingDelete extends ScCommand<typeof PlatformThingD
     if (name) {
       const getThingApiUrl = `${apiUrl}?name=${name}`
       const resp = await conn.get<ThingListApiResponse>(getThingApiUrl)
+      logger.debug('Looked up thing by name', {ids: resp.data.map(({id}) => id), name})
       if (resp.data.length > 1) {
         foundMultiple = true
       } else {
@@ -90,8 +91,9 @@ export default class PlatformThingDelete extends ScCommand<typeof PlatformThingD
             this.log('Deletion cancelled.')
             this.exit(0)
           }
-        } catch {
+        } catch (error) {
           // User cancelled the confirmation (Ctrl+C)
+          logger.debug('Prompt did not complete', describeError(error))
           this.log('Deletion cancelled.')
           this.exit(0)
         }

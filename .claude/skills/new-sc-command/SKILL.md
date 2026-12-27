@@ -178,6 +178,18 @@ Non-obvious invariants:
   `fetchPages()` from `src/lib/pagination.ts`, writing rows through `createTableWriter()`
   so `--all` streams. See `templates/list.ts.template`.
 
+## Logging
+
+`sc-cli-core` already logs command start/finish, flags, org resolution, every API request and
+response, and errors. Most commands need no log lines of their own. Add `logger.debug(...)`
+(from `@dishantlangayan/sc-cli-core`) only where the command:
+
+- makes a decision the request log can't explain, e.g. which id a `--name` resolved to;
+- catches an error and replaces or ignores it: `logger.debug('…', describeError(error))`.
+
+Put values in the data argument, which is redacted by key name, never in the message. Never log
+credentials or a raw error object (HTTP errors carry the Authorization header).
+
 ## Output helpers
 
 From `@dishantlangayan/sc-cli-core`:
