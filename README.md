@@ -43,7 +43,7 @@ $ npm install -g @dishantlangayan/solace-cloud-cli
 $ sc COMMAND
 running command...
 $ sc (--version)
-@dishantlangayan/solace-cloud-cli/0.11.0 linux-x64 node-v24.24.0
+@dishantlangayan/solace-cloud-cli/0.11.1 linux-x64 node-v24.24.0
 $ sc --help [COMMAND]
 USAGE
   $ sc COMMAND
@@ -195,7 +195,7 @@ EXAMPLES
   $ sc account list
 ```
 
-_See code: [src/commands/account/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/account/list.ts)_
+_See code: [src/commands/account/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/account/list.ts)_
 
 ## `sc account login`
 
@@ -245,7 +245,7 @@ EXAMPLES
   $ sc account login --org=my-org-id --base-url=https://api.custom.solace.cloud
 ```
 
-_See code: [src/commands/account/login.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/account/login.ts)_
+_See code: [src/commands/account/login.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/account/login.ts)_
 
 ## `sc account logout`
 
@@ -283,7 +283,7 @@ EXAMPLES
   $ sc account logout --org=my-org-id --no-prompt
 ```
 
-_See code: [src/commands/account/logout.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/account/logout.ts)_
+_See code: [src/commands/account/logout.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/account/logout.ts)_
 
 ## `sc autocomplete [SHELL]`
 
@@ -2745,7 +2745,7 @@ EXAMPLES
   $ sc missionctrl broker-version list --alias=my-alias --family-version=10.25 --all
 ```
 
-_See code: [src/commands/missionctrl/broker-version/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker-version/list.ts)_
+_See code: [src/commands/missionctrl/broker-version/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker-version/list.ts)_
 
 ## `sc missionctrl broker create`
 
@@ -2814,7 +2814,7 @@ EXAMPLES
   $ sc missionctrl broker create --alias=my-alias --name=MyBrokerName --datacenter-id=eks-ca-central-1a --service-class-id=DEVELOPER
 ```
 
-_See code: [src/commands/missionctrl/broker/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/create.ts)_
+_See code: [src/commands/missionctrl/broker/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/create.ts)_
 
 ## `sc missionctrl broker delete`
 
@@ -2857,7 +2857,7 @@ EXAMPLES
   $ sc missionctrl broker delete --broker-id=MyBrokerId --no-prompt
 ```
 
-_See code: [src/commands/missionctrl/broker/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/delete.ts)_
+_See code: [src/commands/missionctrl/broker/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/delete.ts)_
 
 ## `sc missionctrl broker display`
 
@@ -2896,7 +2896,7 @@ EXAMPLES
   $ sc missionctrl broker display --alias=my-alias --name=MyBrokerName
 ```
 
-_See code: [src/commands/missionctrl/broker/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/display.ts)_
+_See code: [src/commands/missionctrl/broker/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/display.ts)_
 
 ## `sc missionctrl broker list`
 
@@ -2957,7 +2957,7 @@ EXAMPLES
   $ sc missionctrl broker list --all
 ```
 
-_See code: [src/commands/missionctrl/broker/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/list.ts)_
+_See code: [src/commands/missionctrl/broker/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/list.ts)_
 
 ## `sc missionctrl broker opstatus`
 
@@ -3001,7 +3001,7 @@ EXAMPLES
   $ sc missionctrl broker opstatus --alias=my-alias -b <broker-id>
 ```
 
-_See code: [src/commands/missionctrl/broker/opstatus.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/opstatus.ts)_
+_See code: [src/commands/missionctrl/broker/opstatus.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/opstatus.ts)_
 
 ## `sc missionctrl broker state`
 
@@ -3043,7 +3043,7 @@ EXAMPLES
   $ sc missionctrl broker state --alias=my-alias --name=MyBrokerName
 ```
 
-_See code: [src/commands/missionctrl/broker/state.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/state.ts)_
+_See code: [src/commands/missionctrl/broker/state.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/state.ts)_
 
 ## `sc missionctrl broker update`
 
@@ -3088,7 +3088,7 @@ EXAMPLES
   $ sc missionctrl broker update --alias=my-alias --name <name> --new-name <new-name>
 ```
 
-_See code: [src/commands/missionctrl/broker/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/update.ts)_
+_See code: [src/commands/missionctrl/broker/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/broker/update.ts)_
 
 ## `sc missionctrl datacenter list`
 
@@ -3148,7 +3148,7 @@ EXAMPLES
   $ sc missionctrl datacenter list --all
 ```
 
-_See code: [src/commands/missionctrl/datacenter/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/datacenter/list.ts)_
+_See code: [src/commands/missionctrl/datacenter/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/datacenter/list.ts)_
 
 ## `sc missionctrl service-class list`
 
@@ -3187,7 +3187,7 @@ EXAMPLES
   $ sc missionctrl service-class list --alias=my-alias --broker-family-version=10.25
 ```
 
-_See code: [src/commands/missionctrl/service-class/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/service-class/list.ts)_
+_See code: [src/commands/missionctrl/service-class/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/missionctrl/service-class/list.ts)_
 
 ## `sc platform env create`
 
@@ -3228,7 +3228,7 @@ EXAMPLES
   $ sc platform env create --alias=my-alias --name=MyEnvironment --isDefault
 ```
 
-_See code: [src/commands/platform/env/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/create.ts)_
+_See code: [src/commands/platform/env/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/platform/env/create.ts)_
 
 ## `sc platform env delete`
 
@@ -3268,7 +3268,7 @@ EXAMPLES
   $ sc platform env delete --env-id=MyEnvId --no-prompt
 ```
 
-_See code: [src/commands/platform/env/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/delete.ts)_
+_See code: [src/commands/platform/env/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/platform/env/delete.ts)_
 
 ## `sc platform env display`
 
@@ -3307,7 +3307,7 @@ EXAMPLES
   $ sc platform env display --alias=my-alias --name=MyEnvName
 ```
 
-_See code: [src/commands/platform/env/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/display.ts)_
+_See code: [src/commands/platform/env/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/platform/env/display.ts)_
 
 ## `sc platform env list`
 
@@ -3349,7 +3349,7 @@ EXAMPLES
   $ sc platform env list --all
 ```
 
-_See code: [src/commands/platform/env/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/list.ts)_
+_See code: [src/commands/platform/env/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/platform/env/list.ts)_
 
 ## `sc platform env update`
 
@@ -3393,7 +3393,7 @@ EXAMPLES
   $ sc platform env update --alias=my-alias --name=MyEnvName --new-name=MyNewEnvName
 ```
 
-_See code: [src/commands/platform/env/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/update.ts)_
+_See code: [src/commands/platform/env/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/platform/env/update.ts)_
 
 ## `sc platform users list`
 
@@ -3448,7 +3448,7 @@ EXAMPLES
   $ sc platform users list --all
 ```
 
-_See code: [src/commands/platform/users/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/users/list.ts)_
+_See code: [src/commands/platform/users/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.1/src/commands/platform/users/list.ts)_
 
 ## `sc plugins`
 
