@@ -183,4 +183,28 @@ describe('missionctrl:broker:create', () => {
     expect(scConnPostStub.getCall(0).calledWith('/missionControl/eventBrokerServices', expectBody)).to.be.true
     expect(stdout).to.contain(printObjectAsKeyValueTable(expectResponse.data as unknown as Record<string, unknown>))
   })
+
+  it('fails without creating a broker when --env-name matches nothing', async () => {
+    // Arrange
+    scConnGetStub.resolves({data: [], meta: {}})
+
+    // Act
+    const {error} = await runCommand(`missionctrl:broker:create -e NoSuchEnv -n ${brokerName} -d ${brokerDC} -c ${brokerSvcClassId}`)
+
+    // Assert
+    expect(error?.message).to.contain('No environments found with name: NoSuchEnv.')
+    expect(scConnPostStub.called).to.be.false
+  })
+
+  it('fails without creating a broker when --env-name matches several environments', async () => {
+    // Arrange
+    scConnGetStub.resolves({data: [anEnv(envName, false, false), anEnv(envName, false, false)], meta: {}})
+
+    // Act
+    const {error} = await runCommand(`missionctrl:broker:create -e ${envName} -n ${brokerName} -d ${brokerDC} -c ${brokerSvcClassId}`)
+
+    // Assert
+    expect(error?.message).to.contain(`Multiple environments found with: ${envName}.`)
+    expect(scConnPostStub.called).to.be.false
+  })
 })

@@ -58,7 +58,6 @@ export default class PlatformEnvDelete extends ScCommand<typeof PlatformEnvDelet
 
     // If env name provided, get the environment matching provided name and delete. If more than one environment matches, an error will be thrown.
     // If env id provided, delete environment with that id
-    let foundMultiple: boolean = false
     if (name) {
       // API call to get environment by name
       const getEnvApiUrl = `${apiUrl}?name=${name}`
@@ -67,44 +66,38 @@ export default class PlatformEnvDelete extends ScCommand<typeof PlatformEnvDelet
       if (resp.data.length === 0) {
         this.error(`No environments found with name: ${name}.`)
       } else if (resp.data.length > 1) {
-        foundMultiple = true
+        this.error(`Multiple environments found with: ${name}. Exactly one environment must match the provided name.`)
       } else {
         envIdToDelete = resp.data[0]?.id
       }
     }
 
-    let message = ''
-    if (foundMultiple) {
-      message = `Multiple environments found with: ${name}. Exactly one environment must match the provided name.`
-      this.warn(message)
-    } else {
-      // Confirm deletion unless --no-prompt flag is set
-      if (!flags['no-prompt']) {
-        const envIdentifier = name || envId
-        try {
-          const shouldProceed = await confirm({
-            default: false,
-            message: `Are you sure you want to delete the environment '${envIdentifier}'?`,
-          })
+    // Confirm deletion unless --no-prompt flag is set
+    if (!flags['no-prompt']) {
+      const envIdentifier = name || envId
+      try {
+        const shouldProceed = await confirm({
+          default: false,
+          message: `Are you sure you want to delete the environment '${envIdentifier}'?`,
+        })
 
-          if (!shouldProceed) {
-            this.log('Deletion cancelled.')
-            this.exit(0)
-          }
-        } catch (error) {
-          // User cancelled the confirmation (Ctrl+C)
-          logger.debug('Prompt did not complete', describeError(error))
+        if (!shouldProceed) {
           this.log('Deletion cancelled.')
           this.exit(0)
         }
+      } catch (error) {
+        // User cancelled the confirmation (Ctrl+C)
+        logger.debug('Prompt did not complete', describeError(error))
+        this.log('Deletion cancelled.')
+        this.exit(0)
       }
-
-      // API call to delete environment by id
-      apiUrl += `/${envIdToDelete}`
-      await conn.delete<string>(apiUrl)
-      message = `Environment with id '${envIdToDelete}' has been deleted successfully.`
-      this.log(message)
     }
+
+    // API call to delete environment by id
+    apiUrl += `/${envIdToDelete}`
+    await conn.delete<string>(apiUrl)
+    const message = `Environment with id '${envIdToDelete}' has been deleted successfully.`
+    this.log(message)
 
     // Return raw json if --json flag is set
     return {message}

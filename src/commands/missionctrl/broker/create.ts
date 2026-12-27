@@ -99,8 +99,10 @@ Token Permissions: [ \`services:post\` ]`
     if (envName) {
       const envApiUrl = `/platform/environments?name=${envName}`
       const envResp = await conn.get<{data: {id: string}[]}>(envApiUrl)
-      if (envResp.data.length > 1) {
-        this.error(`Multiple environments found with: ${name}. Exactly one environment must match the provided name.`)
+      if (envResp.data.length === 0) {
+        this.error(`No environments found with name: ${envName}.`)
+      } else if (envResp.data.length > 1) {
+        this.error(`Multiple environments found with: ${envName}. Exactly one environment must match the provided name.`)
       } else {
         envId = envResp.data[0]?.id
       }

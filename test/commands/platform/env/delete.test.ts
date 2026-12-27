@@ -144,4 +144,17 @@ describe('platform:env:delete', () => {
     expect(error?.message).to.contain('No environments found with name: NoSuchName.')
     expect(scConnDeleteStub.called).to.be.false
   })
+
+  it('fails without sending a request when --name matches several environments', async () => {
+    // Arrange
+    scConnGetStub.resolves({data: [anEnv(envName, false, false), anEnv(envName, false, false)], meta: {}})
+
+    // Act
+    const {error} = await runCommand(`platform:env:delete --name=${envName} --no-prompt`)
+
+    // Assert
+    expect(error?.message).to.contain(`Multiple environments found with: ${envName}.`)
+    expect(error?.oclif?.exit).to.equal(2)
+    expect(scConnDeleteStub.called).to.be.false
+  })
 })
