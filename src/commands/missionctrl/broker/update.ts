@@ -1,4 +1,4 @@
-import {printObjectAsKeyValueTable, ScCommand} from '@dishantlangayan/sc-cli-core'
+import {logger, printObjectAsKeyValueTable, ScCommand} from '@dishantlangayan/sc-cli-core'
 import {Flags} from '@oclif/core'
 
 import {resolveOrgConnection} from '../../../lib/org-utils.js'
@@ -72,6 +72,7 @@ export default class MissionctrlBrokerUpdate extends ScCommand<typeof Missionctr
     if (name) {
       // If broker name provided, get the broker matching provided name. If more than one broker matches, an error will be thrown.
       const resp = await conn.get<EventBrokerListApiResponse>(`${apiUrl}?customAttributes=name=="${name}"`)
+      logger.debug('Looked up broker by name', {ids: resp.data.map(({id}) => id), name})
       if (resp.data.length === 0) {
         this.error(`No brokers found with name: ${name}.`)
       } else if (resp.data.length > 1) {

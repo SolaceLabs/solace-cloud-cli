@@ -1,4 +1,4 @@
-import {OrgError, OrgErrorCode, OrgManager, ScCommand, ScConnection} from '@dishantlangayan/sc-cli-core'
+import {describeError, logger, OrgError, OrgErrorCode, OrgManager, ScCommand, ScConnection} from '@dishantlangayan/sc-cli-core'
 import {Command} from '@oclif/core'
 
 /**
@@ -33,6 +33,7 @@ export async function resolveOrgConnection(
 
     // If org identifier provided, validate and use it
     if (orgIdentifier) {
+      logger.debug('Using the organization from the --org or --alias flag', {org: orgIdentifier})
       const org = await orgManager.getOrg(orgIdentifier)
       if (!org) {
         command.error(
@@ -61,10 +62,12 @@ export async function resolveOrgConnection(
       }
     }
 
+    logger.debug('Using the default organization', {alias: defaultOrg.alias, org: defaultOrg.orgId})
     return await orgManager.createConnection(defaultOrg.orgId, timeout)
   } catch (error) {
     // Handle OrgManager-specific errors
     if (error instanceof OrgError) {
+      logger.debug('Could not resolve the organization', describeError(error))
       switch (error.code) {
         case OrgErrorCode.INVALID_ACCESS_TOKEN: {
           command.error(

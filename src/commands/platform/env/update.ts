@@ -1,4 +1,4 @@
-import {printObjectAsKeyValueTable, ScCommand} from '@dishantlangayan/sc-cli-core'
+import {logger, printObjectAsKeyValueTable, ScCommand} from '@dishantlangayan/sc-cli-core'
 import {Flags} from '@oclif/core'
 
 import {resolveOrgConnection} from '../../../lib/org-utils.js'
@@ -78,6 +78,7 @@ export default class PlatformEnvUpdate extends ScCommand<typeof PlatformEnvUpdat
       // API call to get environment by name
       const getEnvApiUrl = `${apiUrl}?name=${name}`
       const resp = await conn.get<EnvironmentListApiResponse>(getEnvApiUrl)
+      logger.debug('Looked up environment by name', {ids: resp.data.map(({id}) => id), name})
       if (resp.data.length > 1) {
         this.error(`Multiple environments found with: ${name}. Exactly one environment must match the provided name.`)
       } else {

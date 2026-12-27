@@ -1,4 +1,4 @@
-import {printObjectAsKeyValueTable, ScCommand} from '@dishantlangayan/sc-cli-core'
+import {describeError, logger, printObjectAsKeyValueTable, ScCommand} from '@dishantlangayan/sc-cli-core'
 import {confirm} from '@inquirer/prompts'
 import {Flags} from '@oclif/core'
 
@@ -64,6 +64,7 @@ Token Permissions: [ \`services:delete\` **or** \`services:delete:self\` **or** 
       // API call to get broker by name
       const getBrokersApiUrl = `${apiUrl}?customAttributes=name=="${name}"`
       const resp = await conn.get<EventBrokerListApiResponse>(getBrokersApiUrl)
+      logger.debug('Looked up broker by name', {ids: resp.data.map(({id}) => id), name})
       if (resp.data.length > 1) {
         this.error(
           `Multiple event broker services found with: ${name}. Exactly one broker must match the provided name.`,
@@ -86,8 +87,9 @@ Token Permissions: [ \`services:delete\` **or** \`services:delete:self\` **or** 
           this.log('Deletion cancelled.')
           this.exit(0)
         }
-      } catch {
+      } catch (error) {
         // User cancelled the confirmation (Ctrl+C)
+        logger.debug('Prompt did not complete', describeError(error))
         this.log('Deletion cancelled.')
         this.exit(0)
       }
