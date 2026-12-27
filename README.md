@@ -43,7 +43,7 @@ $ npm install -g @dishantlangayan/solace-cloud-cli
 $ sc COMMAND
 running command...
 $ sc (--version)
-@dishantlangayan/solace-cloud-cli/0.10.0 linux-x64 node-v24.22.3
+@dishantlangayan/solace-cloud-cli/0.11.0 linux-x64 node-v24.24.0
 $ sc --help [COMMAND]
 USAGE
   $ sc COMMAND
@@ -183,7 +183,7 @@ USAGE
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -195,7 +195,7 @@ EXAMPLES
   $ sc account list
 ```
 
-_See code: [src/commands/account/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/account/list.ts)_
+_See code: [src/commands/account/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/account/list.ts)_
 
 ## `sc account login`
 
@@ -217,7 +217,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -245,7 +245,7 @@ EXAMPLES
   $ sc account login --org=my-org-id --base-url=https://api.custom.solace.cloud
 ```
 
-_See code: [src/commands/account/login.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/account/login.ts)_
+_See code: [src/commands/account/login.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/account/login.ts)_
 
 ## `sc account logout`
 
@@ -262,7 +262,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -283,7 +283,7 @@ EXAMPLES
   $ sc account logout --org=my-org-id --no-prompt
 ```
 
-_See code: [src/commands/account/logout.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/account/logout.ts)_
+_See code: [src/commands/account/logout.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/account/logout.ts)_
 
 ## `sc autocomplete [SHELL]`
 
@@ -335,7 +335,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -348,7 +348,7 @@ EXAMPLES
   $ sc broker acl-profile client-connect-exceptions create --name=myProfile --address=192.168.1.0/24
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/client-connect-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/client-connect-exceptions/create.ts)_
 
 ## `sc broker acl-profile client-connect-exceptions delete`
 
@@ -369,7 +369,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -385,7 +385,7 @@ EXAMPLES
   $ sc broker acl-profile client-connect-exceptions delete --name=myProfile --address=10.0.0.0/8 --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/client-connect-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/client-connect-exceptions/delete.ts)_
 
 ## `sc broker acl-profile client-connect-exceptions list`
 
@@ -404,7 +404,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -417,7 +417,7 @@ EXAMPLES
   $ sc broker acl-profile client-connect-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/client-connect-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/client-connect-exceptions/list.ts)_
 
 ## `sc broker acl-profile create`
 
@@ -451,7 +451,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -471,7 +471,7 @@ EXAMPLES
   $ sc broker acl-profile create --name=myProfile --client-connect-default-action=allow --publish-topic-default-action=disallow --subscribe-topic-default-action=allow
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/create.ts)_
 
 ## `sc broker acl-profile delete`
 
@@ -491,7 +491,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -508,7 +508,7 @@ EXAMPLES
   $ sc broker acl-profile delete --name=myProfile --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/delete.ts)_
 
 ## `sc broker acl-profile display`
 
@@ -527,7 +527,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -540,7 +540,7 @@ EXAMPLES
   $ sc broker acl-profile display --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/display.ts)_
 
 ## `sc broker acl-profile list`
 
@@ -562,7 +562,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -583,7 +583,7 @@ EXAMPLES
   $ sc broker acl-profile list --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/list.ts)_
 
 ## `sc broker acl-profile publish-topic-exceptions create`
 
@@ -605,7 +605,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -620,7 +620,7 @@ EXAMPLES
   $ sc broker acl-profile publish-topic-exceptions create --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/publish-topic-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/publish-topic-exceptions/create.ts)_
 
 ## `sc broker acl-profile publish-topic-exceptions delete`
 
@@ -643,7 +643,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -659,7 +659,7 @@ EXAMPLES
   $ sc broker acl-profile publish-topic-exceptions delete --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/publish-topic-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/publish-topic-exceptions/delete.ts)_
 
 ## `sc broker acl-profile publish-topic-exceptions list`
 
@@ -678,7 +678,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -691,7 +691,7 @@ EXAMPLES
   $ sc broker acl-profile publish-topic-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/publish-topic-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/publish-topic-exceptions/list.ts)_
 
 ## `sc broker acl-profile subscribe-share-name-exceptions create`
 
@@ -713,7 +713,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -728,7 +728,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-share-name-exceptions create --name=myProfile --topic="devices/+" --syntax=mqtt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/create.ts)_
 
 ## `sc broker acl-profile subscribe-share-name-exceptions delete`
 
@@ -751,7 +751,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -767,7 +767,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-share-name-exceptions delete --name=myProfile --topic="devices/+" --syntax=mqtt --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/delete.ts)_
 
 ## `sc broker acl-profile subscribe-share-name-exceptions list`
 
@@ -786,7 +786,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -799,7 +799,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-share-name-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/subscribe-share-name-exceptions/list.ts)_
 
 ## `sc broker acl-profile subscribe-topic-exceptions create`
 
@@ -821,7 +821,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -837,7 +837,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-topic-exceptions create --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/create.ts)_
 
 ## `sc broker acl-profile subscribe-topic-exceptions delete`
 
@@ -860,7 +860,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -877,7 +877,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-topic-exceptions delete --name=myProfile --topic="devices/+/telemetry" --syntax=mqtt --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/delete.ts)_
 
 ## `sc broker acl-profile subscribe-topic-exceptions list`
 
@@ -896,7 +896,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -909,7 +909,7 @@ EXAMPLES
   $ sc broker acl-profile subscribe-topic-exceptions list --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/subscribe-topic-exceptions/list.ts)_
 
 ## `sc broker acl-profile update`
 
@@ -943,7 +943,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -957,7 +957,7 @@ EXAMPLES
   $ sc broker acl-profile update --acl-profile-name=myProfile --publish-topic-default-action=disallow
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/acl-profile/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/acl-profile/update.ts)_
 
 ## `sc broker client-profile create`
 
@@ -1062,7 +1062,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1081,7 +1081,7 @@ EXAMPLES
   $ sc broker client-profile create --name=myProfile --event-subscription-count-threshold=5000:4000
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-profile/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-profile/create.ts)_
 
 ## `sc broker client-profile delete`
 
@@ -1101,7 +1101,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1116,7 +1116,7 @@ EXAMPLES
   $ sc broker client-profile delete --name=myProfile --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-profile/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-profile/delete.ts)_
 
 ## `sc broker client-profile display`
 
@@ -1135,7 +1135,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1147,7 +1147,7 @@ EXAMPLES
   $ sc broker client-profile display --name=myProfile
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-profile/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-profile/display.ts)_
 
 ## `sc broker client-profile list`
 
@@ -1169,7 +1169,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1192,7 +1192,7 @@ EXAMPLES
   $ sc broker client-profile list --name="*prod*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-profile/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-profile/list.ts)_
 
 ## `sc broker client-profile update`
 
@@ -1297,7 +1297,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1316,7 +1316,7 @@ EXAMPLES
   $ sc broker client-profile update --name=myProfile --event-egress-flow-count-threshold=90%:70%
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-profile/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-profile/update.ts)_
 
 ## `sc broker client-username create`
 
@@ -1344,7 +1344,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1366,7 +1366,7 @@ EXAMPLES
   $ sc broker client-username create --username=admin --enabled --subscription-manager-enabled --guaranteed-endpoint-permission-override-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-username/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-username/create.ts)_
 
 ## `sc broker client-username delete`
 
@@ -1386,7 +1386,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1405,7 +1405,7 @@ EXAMPLES
   $ sc broker client-username delete --username=user1 --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-username/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-username/delete.ts)_
 
 ## `sc broker client-username display`
 
@@ -1424,7 +1424,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1437,7 +1437,7 @@ EXAMPLES
   $ sc broker client-username display --username=user1
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-username/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-username/display.ts)_
 
 ## `sc broker client-username list`
 
@@ -1459,7 +1459,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1482,7 +1482,7 @@ EXAMPLES
   $ sc broker client-username list --username="admin*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-username/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-username/list.ts)_
 
 ## `sc broker client-username update`
 
@@ -1511,7 +1511,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1535,7 +1535,7 @@ EXAMPLES
   $ sc broker client-username update --username=admin --subscription-manager-enabled --guaranteed-endpoint-permission-override-enabled
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/client-username/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/client-username/update.ts)_
 
 ## `sc broker login basic`
 
@@ -1557,7 +1557,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1578,7 +1578,7 @@ EXAMPLES
   $ sc broker login basic --broker-name=default-broker --semp-url=https://broker.example.com --semp-port=943 --set-default
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/login/basic.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/login/basic.ts)_
 
 ## `sc broker login cloud`
 
@@ -1596,7 +1596,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1622,7 +1622,7 @@ EXAMPLES
   $ sc broker login cloud --broker-name=prod --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/login/cloud.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/login/cloud.ts)_
 
 ## `sc broker login list`
 
@@ -1634,7 +1634,7 @@ USAGE
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1647,7 +1647,7 @@ EXAMPLES
   $ sc broker login list
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/login/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/login/list.ts)_
 
 ## `sc broker logout`
 
@@ -1664,7 +1664,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1683,7 +1683,7 @@ EXAMPLES
   $ sc broker logout --broker-name=prod --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/logout.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/logout.ts)_
 
 ## `sc broker msg-vpn create`
 
@@ -1791,7 +1791,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1807,7 +1807,7 @@ EXAMPLES
   $ sc broker msg-vpn create --name=myVpn --event-connection-count-threshold=80%:60% --event-egress-msg-rate-threshold=4000000:3000000
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/msg-vpn/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/msg-vpn/create.ts)_
 
 ## `sc broker msg-vpn delete`
 
@@ -1826,7 +1826,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1842,7 +1842,7 @@ EXAMPLES
   $ sc broker msg-vpn delete --name=myVpn --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/msg-vpn/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/msg-vpn/delete.ts)_
 
 ## `sc broker msg-vpn display`
 
@@ -1860,7 +1860,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1873,7 +1873,7 @@ EXAMPLES
   $ sc broker msg-vpn display --name=myVpn
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/msg-vpn/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/msg-vpn/display.ts)_
 
 ## `sc broker msg-vpn list`
 
@@ -1894,7 +1894,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -1916,7 +1916,7 @@ EXAMPLES
   $ sc broker msg-vpn list --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/msg-vpn/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/msg-vpn/list.ts)_
 
 ## `sc broker msg-vpn update`
 
@@ -2024,7 +2024,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2042,7 +2042,7 @@ EXAMPLES
   $ sc broker msg-vpn update --name=myVpn --event-msg-spool-usage-threshold=90%:75%
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/msg-vpn/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/msg-vpn/update.ts)_
 
 ## `sc broker queue-template create`
 
@@ -2100,7 +2100,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2119,7 +2119,7 @@ EXAMPLES
   $ sc broker queue-template create --name=myTemplate --event-bind-count-threshold=80%:60%
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue-template/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue-template/create.ts)_
 
 ## `sc broker queue-template delete`
 
@@ -2139,7 +2139,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2158,7 +2158,7 @@ EXAMPLES
   $ sc broker queue-template delete --name=myTemplate --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue-template/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue-template/delete.ts)_
 
 ## `sc broker queue-template display`
 
@@ -2177,7 +2177,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2190,7 +2190,7 @@ EXAMPLES
   $ sc broker queue-template display --name=myTemplate
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue-template/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue-template/display.ts)_
 
 ## `sc broker queue-template list`
 
@@ -2212,7 +2212,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2235,7 +2235,7 @@ EXAMPLES
   $ sc broker queue-template list --name="*test*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue-template/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue-template/list.ts)_
 
 ## `sc broker queue-template update`
 
@@ -2293,7 +2293,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2312,7 +2312,7 @@ EXAMPLES
   $ sc broker queue-template update --name=myTemplate --event-msg-spool-usage-threshold=90%:70%
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue-template/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue-template/update.ts)_
 
 ## `sc broker queue create`
 
@@ -2361,7 +2361,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2375,7 +2375,7 @@ EXAMPLES
   $ sc broker queue create --name=myQueue --event-bind-count-threshold=80%:60% --event-msg-spool-usage-threshold=25%:18%
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/create.ts)_
 
 ## `sc broker queue delete`
 
@@ -2395,7 +2395,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2411,7 +2411,7 @@ EXAMPLES
   $ sc broker queue delete --queue-name=myQueue --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/delete.ts)_
 
 ## `sc broker queue display`
 
@@ -2431,7 +2431,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2446,7 +2446,7 @@ EXAMPLES
   $ sc broker queue display --queue-name=myQueue --show-subscriptions
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/display.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/display.ts)_
 
 ## `sc broker queue list`
 
@@ -2468,7 +2468,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2492,7 +2492,7 @@ EXAMPLES
   $ sc broker queue list --name="*test*" --count=5 --all
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/list.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/list.ts)_
 
 ## `sc broker queue subscriptions create`
 
@@ -2512,7 +2512,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2532,7 +2532,7 @@ EXAMPLES
   $ sc broker queue subscriptions create --name=myQueue --topic=events/user/*
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/subscriptions/create.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/subscriptions/create.ts)_
 
 ## `sc broker queue subscriptions delete`
 
@@ -2553,7 +2553,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2569,7 +2569,7 @@ EXAMPLES
   $ sc broker queue subscriptions delete --name=myQueue --topic=orders/> --no-prompt
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/subscriptions/delete.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/subscriptions/delete.ts)_
 
 ## `sc broker queue update`
 
@@ -2617,7 +2617,7 @@ EVENT THRESHOLD FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2635,7 +2635,7 @@ EXAMPLES
   $ sc broker queue update --name=myQueue --event-msg-spool-usage-threshold=90%:70%
 ```
 
-_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.13.0/src/commands/broker/queue/update.ts)_
+_See code: [@dishantlangayan/sc-plugin-broker](https://github.com/dishantlangayan/sc-plugin-broker/blob/v0.14.0/src/commands/broker/queue/update.ts)_
 
 ## `sc commands`
 
@@ -2722,7 +2722,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2745,7 +2745,7 @@ EXAMPLES
   $ sc missionctrl broker-version list --alias=my-alias --family-version=10.25 --all
 ```
 
-_See code: [src/commands/missionctrl/broker-version/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker-version/list.ts)_
+_See code: [src/commands/missionctrl/broker-version/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker-version/list.ts)_
 
 ## `sc missionctrl broker create`
 
@@ -2795,7 +2795,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2814,7 +2814,7 @@ EXAMPLES
   $ sc missionctrl broker create --alias=my-alias --name=MyBrokerName --datacenter-id=eks-ca-central-1a --service-class-id=DEVELOPER
 ```
 
-_See code: [src/commands/missionctrl/broker/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/create.ts)_
+_See code: [src/commands/missionctrl/broker/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/create.ts)_
 
 ## `sc missionctrl broker delete`
 
@@ -2835,7 +2835,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2857,7 +2857,7 @@ EXAMPLES
   $ sc missionctrl broker delete --broker-id=MyBrokerId --no-prompt
 ```
 
-_See code: [src/commands/missionctrl/broker/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/delete.ts)_
+_See code: [src/commands/missionctrl/broker/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/delete.ts)_
 
 ## `sc missionctrl broker display`
 
@@ -2877,7 +2877,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2896,7 +2896,7 @@ EXAMPLES
   $ sc missionctrl broker display --alias=my-alias --name=MyBrokerName
 ```
 
-_See code: [src/commands/missionctrl/broker/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/display.ts)_
+_See code: [src/commands/missionctrl/broker/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/display.ts)_
 
 ## `sc missionctrl broker list`
 
@@ -2936,7 +2936,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -2957,7 +2957,7 @@ EXAMPLES
   $ sc missionctrl broker list --all
 ```
 
-_See code: [src/commands/missionctrl/broker/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/list.ts)_
+_See code: [src/commands/missionctrl/broker/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/list.ts)_
 
 ## `sc missionctrl broker opstatus`
 
@@ -2981,7 +2981,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3001,7 +3001,7 @@ EXAMPLES
   $ sc missionctrl broker opstatus --alias=my-alias -b <broker-id>
 ```
 
-_See code: [src/commands/missionctrl/broker/opstatus.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/opstatus.ts)_
+_See code: [src/commands/missionctrl/broker/opstatus.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/opstatus.ts)_
 
 ## `sc missionctrl broker state`
 
@@ -3021,7 +3021,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3043,7 +3043,7 @@ EXAMPLES
   $ sc missionctrl broker state --alias=my-alias --name=MyBrokerName
 ```
 
-_See code: [src/commands/missionctrl/broker/state.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/state.ts)_
+_See code: [src/commands/missionctrl/broker/state.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/state.ts)_
 
 ## `sc missionctrl broker update`
 
@@ -3067,7 +3067,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3088,7 +3088,7 @@ EXAMPLES
   $ sc missionctrl broker update --alias=my-alias --name <name> --new-name <new-name>
 ```
 
-_See code: [src/commands/missionctrl/broker/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/broker/update.ts)_
+_See code: [src/commands/missionctrl/broker/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/broker/update.ts)_
 
 ## `sc missionctrl datacenter list`
 
@@ -3125,7 +3125,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3148,7 +3148,7 @@ EXAMPLES
   $ sc missionctrl datacenter list --all
 ```
 
-_See code: [src/commands/missionctrl/datacenter/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/datacenter/list.ts)_
+_See code: [src/commands/missionctrl/datacenter/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/datacenter/list.ts)_
 
 ## `sc missionctrl service-class list`
 
@@ -3168,7 +3168,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3187,7 +3187,7 @@ EXAMPLES
   $ sc missionctrl service-class list --alias=my-alias --broker-family-version=10.25
 ```
 
-_See code: [src/commands/missionctrl/service-class/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/missionctrl/service-class/list.ts)_
+_See code: [src/commands/missionctrl/service-class/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/missionctrl/service-class/list.ts)_
 
 ## `sc platform env create`
 
@@ -3212,7 +3212,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3228,7 +3228,7 @@ EXAMPLES
   $ sc platform env create --alias=my-alias --name=MyEnvironment --isDefault
 ```
 
-_See code: [src/commands/platform/env/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/platform/env/create.ts)_
+_See code: [src/commands/platform/env/create.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/create.ts)_
 
 ## `sc platform env delete`
 
@@ -3248,7 +3248,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3268,7 +3268,7 @@ EXAMPLES
   $ sc platform env delete --env-id=MyEnvId --no-prompt
 ```
 
-_See code: [src/commands/platform/env/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/platform/env/delete.ts)_
+_See code: [src/commands/platform/env/delete.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/delete.ts)_
 
 ## `sc platform env display`
 
@@ -3287,7 +3287,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3307,7 +3307,7 @@ EXAMPLES
   $ sc platform env display --alias=my-alias --name=MyEnvName
 ```
 
-_See code: [src/commands/platform/env/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/platform/env/display.ts)_
+_See code: [src/commands/platform/env/display.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/display.ts)_
 
 ## `sc platform env list`
 
@@ -3331,7 +3331,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3349,7 +3349,7 @@ EXAMPLES
   $ sc platform env list --all
 ```
 
-_See code: [src/commands/platform/env/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/platform/env/list.ts)_
+_See code: [src/commands/platform/env/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/list.ts)_
 
 ## `sc platform env update`
 
@@ -3372,7 +3372,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3393,7 +3393,7 @@ EXAMPLES
   $ sc platform env update --alias=my-alias --name=MyEnvName --new-name=MyNewEnvName
 ```
 
-_See code: [src/commands/platform/env/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/platform/env/update.ts)_
+_See code: [src/commands/platform/env/update.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/env/update.ts)_
 
 ## `sc platform users list`
 
@@ -3423,7 +3423,7 @@ FLAGS
 
 GLOBAL FLAGS
   --json                Format output as json.
-  --log-level=<option>  [default: info] Specify level for logging.
+  --log-level=<option>  [default: info, env: SC_LOG_LEVEL] Specify level for logging.
                         <options: debug|warn|error|info|trace>
 
 DESCRIPTION
@@ -3448,7 +3448,7 @@ EXAMPLES
   $ sc platform users list --all
 ```
 
-_See code: [src/commands/platform/users/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.10.0/src/commands/platform/users/list.ts)_
+_See code: [src/commands/platform/users/list.ts](https://github.com/SolaceLabs/solace-cloud-cli/blob/v0.11.0/src/commands/platform/users/list.ts)_
 
 ## `sc plugins`
 
