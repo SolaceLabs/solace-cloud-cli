@@ -64,7 +64,9 @@ export default class PlatformEnvDelete extends ScCommand<typeof PlatformEnvDelet
       const getEnvApiUrl = `${apiUrl}?name=${name}`
       const resp = await conn.get<EnvironmentListApiResponse>(getEnvApiUrl)
       logger.debug('Looked up environment by name', {ids: resp.data.map(({id}) => id), name})
-      if (resp.data.length > 1) {
+      if (resp.data.length === 0) {
+        this.error(`No environments found with name: ${name}.`)
+      } else if (resp.data.length > 1) {
         foundMultiple = true
       } else {
         envIdToDelete = resp.data[0]?.id

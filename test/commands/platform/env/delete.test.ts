@@ -132,4 +132,16 @@ describe('platform:env:delete', () => {
     expect(scConnDeleteStub.getCall(0).calledWith(`/platform/environments/id${envName}`)).to.be.true
     expect(stdout).to.contain(deleteSuccessMsg)
   })
+
+  it('fails without sending a request when --name matches nothing', async () => {
+    // Arrange
+    scConnGetStub.resolves({data: [], meta: {}})
+
+    // Act
+    const {error} = await runCommand('platform:env:delete --name=NoSuchName --no-prompt')
+
+    // Assert
+    expect(error?.message).to.contain('No environments found with name: NoSuchName.')
+    expect(scConnDeleteStub.called).to.be.false
+  })
 })

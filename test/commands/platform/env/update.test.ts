@@ -157,4 +157,16 @@ describe('platform:env:update', () => {
     expect(scConnUpdateStub.getCall(0).calledWith(`/platform/environments/id${envName}`, expectBody)).to.be.true
     expect(stdout).to.contain(printObjectAsKeyValueTable(expectResponse.data as unknown as Record<string, unknown>))
   })
+
+  it('fails without sending a request when --name matches nothing', async () => {
+    // Arrange
+    scConnGetStub.resolves({data: [], meta: {}})
+
+    // Act
+    const {error} = await runCommand('platform:env:update --name=NoSuchName --new-name=NewName')
+
+    // Assert
+    expect(error?.message).to.contain('No environments found with name: NoSuchName.')
+    expect(scConnUpdateStub.called).to.be.false
+  })
 })

@@ -79,7 +79,9 @@ export default class PlatformEnvUpdate extends ScCommand<typeof PlatformEnvUpdat
       const getEnvApiUrl = `${apiUrl}?name=${name}`
       const resp = await conn.get<EnvironmentListApiResponse>(getEnvApiUrl)
       logger.debug('Looked up environment by name', {ids: resp.data.map(({id}) => id), name})
-      if (resp.data.length > 1) {
+      if (resp.data.length === 0) {
+        this.error(`No environments found with name: ${name}.`)
+      } else if (resp.data.length > 1) {
         this.error(`Multiple environments found with: ${name}. Exactly one environment must match the provided name.`)
       } else {
         envIdToUpdate = resp.data[0]?.id

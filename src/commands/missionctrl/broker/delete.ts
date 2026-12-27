@@ -65,7 +65,9 @@ Token Permissions: [ \`services:delete\` **or** \`services:delete:self\` **or** 
       const getBrokersApiUrl = `${apiUrl}?customAttributes=name=="${name}"`
       const resp = await conn.get<EventBrokerListApiResponse>(getBrokersApiUrl)
       logger.debug('Looked up broker by name', {ids: resp.data.map(({id}) => id), name})
-      if (resp.data.length > 1) {
+      if (resp.data.length === 0) {
+        this.error(`No brokers found with name: ${name}.`)
+      } else if (resp.data.length > 1) {
         this.error(
           `Multiple event broker services found with: ${name}. Exactly one broker must match the provided name.`,
         )

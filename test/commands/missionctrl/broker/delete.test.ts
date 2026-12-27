@@ -129,4 +129,16 @@ describe('missionctrl:broker:delete', () => {
     expect(scConnDeleteStub.getCall(0).calledWith(`/missionControl/eventBrokerServices/${brokerId}`)).to.be.true
     expect(stdout).to.contain(printObjectAsKeyValueTable(expectBrokerOpResponse.data as unknown as Record<string, unknown>))
   })
+
+  it('fails without sending a request when --name matches nothing', async () => {
+    // Arrange
+    scConnGetStub.resolves({data: [], meta: {}})
+
+    // Act
+    const {error} = await runCommand('missionctrl:broker:delete --name=NoSuchName --no-prompt')
+
+    // Assert
+    expect(error?.message).to.contain('No brokers found with name: NoSuchName.')
+    expect(scConnDeleteStub.called).to.be.false
+  })
 })
